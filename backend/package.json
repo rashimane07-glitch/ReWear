@@ -13,6 +13,8 @@
     "seed:demo:dry": "node scripts/seed-demo.js --dry-run",
     "demo:restore-images": "node scripts/restore-demo-images.js",
     "demo:restore-images:dry": "node scripts/restore-demo-images.js --dry-run",
+    "images:migrate": "node scripts/migrate-images-to-imagekit.js",
+    "images:migrate:dry": "node scripts/migrate-images-to-imagekit.js --dry-run",
     "demo:seller-login": "node scripts/demo-seller-login.js",
     "demo:seller-login:dry": "node scripts/demo-seller-login.js --dry-run",
     "db:verify-browse": "node scripts/verify-browse.js",

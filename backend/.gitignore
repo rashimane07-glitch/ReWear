@@ -21,3 +21,6 @@ dist/
 
 # User-uploaded listing images (local storage)
 uploads/
+
+# Backups written by scripts/migrate-images-to-imagekit.js (local only)
+backups/
